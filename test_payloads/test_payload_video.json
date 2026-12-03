@@ -1,15 +1,19 @@
 {
   "instances": [
     {
-      "input_files": [
-        "gs://ggn-nmfs-osi-dev-1-data/<TODO_YOUR_FOLDER>/test-images/bigfish.mp4"
-      ],
-      "output_file": "gs://ggn-nmfs-osi-dev-1-data/<TODO_YOUR_FOLDER>/test-outputs/bigfish_output.json",
+      "input_path": "gs://YOUR_INPUT_BUCKET/test_payloads/bigfish.mp4",
       "config": {
-        "options": {
-          "conf_thresh": 0.45
+        "metadata_repair": {
+          "mode": "auto",
+          "fps": 30,
+          "drop_audio": false
         }
       }
     }
-  ]
+  ],
+  "parameters": {
+    "OUTPUT_BUCKET": "YOUR_OUTPUT_BUCKET",
+    "OUTPUT_FOLDER": "test_outputs/web_optimizer"
+  }
 }
+
